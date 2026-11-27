@@ -84,6 +84,8 @@ mini-rpc/
 - [Day6执行链路深度讲解](./docs/Day6执行链路深度讲解.md)：已创建
 - [Day7执行链路深度讲解](./docs/Day7执行链路深度讲解.md)：已创建
 - [mini-RPC项目面试话术](./docs/mini-RPC项目面试话术.md)：已创建
+- [项目困难排查案例](./docs/项目困难排查案例.md)：已创建
+- [项目面试问答库](./docs/项目面试问答库.md)：已创建
 
 ## 6. 开发与学习原则
 
@@ -120,8 +122,10 @@ Day7 不是“再往项目里加一个功能点”，而是把前面已经跑通
 
 1. [Day7执行链路深度讲解](./docs/Day7执行链路深度讲解.md)
 2. [mini-RPC项目面试话术](./docs/mini-RPC项目面试话术.md)
-3. [变更日志](./docs/变更日志.md) 中 Day7 条目
-4. `rpc-core` / `rpc-client` / `rpc-registry` / `rpc-demo` 里的 Day7 相关代码
+3. [项目困难排查案例](./docs/项目困难排查案例.md)
+4. [项目面试问答库](./docs/项目面试问答库.md)
+5. [变更日志](./docs/变更日志.md) 中 Day7 条目
+6. `rpc-core` / `rpc-client` / `rpc-registry` / `rpc-demo` 里的 Day7 相关代码
 ---
 
 如果你是第一次阅读本项目，建议先读：
